@@ -1,5 +1,9 @@
 # Smart Scan
 
+<p align="center">
+  <img src="Assets/logo.svg" alt="Scannex logo" width="120"/>
+</p>
+
 Smart Scan is a macOS SwiftUI desktop app that discovers Image Capture scanners, scans from ADF or flatbed, previews pages, exports to PDF or PNG, and uploads directly into a selected Google Drive folder.
 
 ## Requirements
