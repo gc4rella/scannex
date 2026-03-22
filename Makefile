@@ -21,6 +21,10 @@ install: build
 	@# Create .app bundle structure
 	@mkdir -p "$(APP_BUNDLE)/Contents/MacOS"
 	@mkdir -p "$(APP_BUNDLE)/Contents/Resources"
+	@# Copy app icon
+	@if [ -f Assets/AppIcon.icns ]; then \
+		cp Assets/AppIcon.icns "$(APP_BUNDLE)/Contents/Resources/AppIcon.icns"; \
+	fi
 	@# Copy executable
 	@cp "$$(swift build -c release --show-bin-path)/$(EXECUTABLE)" "$(APP_BUNDLE)/Contents/MacOS/$(EXECUTABLE)"
 	@# Generate Info.plist
