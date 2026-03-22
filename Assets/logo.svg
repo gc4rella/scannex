@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background: dark rounded square -->
+  <rect width="200" height="200" rx="44" ry="44" fill="#1C1C1E"/>
+
+  <!-- Document: white rectangle with subtle shadow -->
+  <rect x="54" y="38" width="92" height="116" rx="6" ry="6"
+        fill="rgba(0,0,0,0.35)"/>
+  <rect x="52" y="36" width="92" height="116" rx="6" ry="6"
+        fill="#F5F5F7"/>
+
+  <!-- Scan line glow (soft indigo blur) -->
+  <rect x="52" y="89" width="92" height="8" rx="4" ry="4"
+        fill="#7B61FF" opacity="0.3"/>
+  <!-- Scan line core -->
+  <rect x="52" y="91" width="92" height="3" rx="1.5" ry="1.5"
+        fill="#7B61FF"/>
+
+  <!-- Subtle document lines (ruled paper feel) -->
+  <rect x="66" y="60" width="64" height="2" rx="1" fill="#D1D1D6" opacity="0.8"/>
+  <rect x="66" y="70" width="52" height="2" rx="1" fill="#D1D1D6" opacity="0.8"/>
+  <rect x="66" y="110" width="56" height="2" rx="1" fill="#D1D1D6" opacity="0.8"/>
+  <rect x="66" y="120" width="40" height="2" rx="1" fill="#D1D1D6" opacity="0.6"/>
+  <rect x="66" y="130" width="48" height="2" rx="1" fill="#D1D1D6" opacity="0.6"/>
+</svg>
