@@ -44,3 +44,7 @@ swift test --disable-sandbox --scratch-path "$PWD/.build/scratch"
 - PNG export produces one file per page.
 - The app keeps only temporary local working files and cleans exported files after successful upload.
 - OCR, page editing, and multiple Google accounts are intentionally out of scope for v1.
+
+## License
+
+Smart Scan is available under the [MIT License](LICENSE).
